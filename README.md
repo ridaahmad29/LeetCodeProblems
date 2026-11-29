@@ -271,6 +271,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0438-find-all-anagrams-in-a-string](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0443-string-compression) |
 | [0500-keyboard-row](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0500-keyboard-row) |
+| [0516-longest-palindromic-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0516-longest-palindromic-subsequence) |
 | [0541-reverse-string-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0567-permutation-in-string) |
@@ -372,6 +373,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0213-house-robber-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1137-n-th-tribonacci-number) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1277-count-square-submatrices-with-all-ones) |
