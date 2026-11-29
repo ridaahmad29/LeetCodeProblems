@@ -44,6 +44,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0215-kth-largest-element-in-an-array](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0494-target-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0494-target-sum) |
@@ -371,6 +372,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0124-binary-tree-maximum-path-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0516-longest-palindromic-subsequence) |
@@ -759,6 +761,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0112-path-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -857,9 +860,14 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0494-target-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
