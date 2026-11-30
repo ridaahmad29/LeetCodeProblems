@@ -79,6 +79,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [1636-sort-array-by-increasing-frequency](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1732-find-the-highest-altitude](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1765-map-of-highest-peak](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1765-map-of-highest-peak) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1833-maximum-ice-cream-bars](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1833-maximum-ice-cream-bars) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -142,6 +143,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [1020-number-of-enclaves](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1572-matrix-diagonal-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1572-matrix-diagonal-sum) |
+| [1765-map-of-highest-peak](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1765-map-of-highest-peak) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/3142-check-if-grid-satisfies-conditions) |
 ## Simulation
@@ -790,6 +792,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0841-keys-and-rooms](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1020-number-of-enclaves) |
+| [1765-map-of-highest-peak](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1765-map-of-highest-peak) |
 ## Database
 |  |
 | ------- |
