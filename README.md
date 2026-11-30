@@ -54,6 +54,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0496-next-greater-element-i](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0575-distribute-candies) |
@@ -134,6 +135,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0073-set-matrix-zeroes](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0994-rotting-oranges) |
@@ -384,6 +386,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0392-is-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0392-is-subsequence) |
 | [0494-target-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0516-longest-palindromic-subsequence) |
+| [0542-01-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1137-n-th-tribonacci-number) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -781,6 +784,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0841-keys-and-rooms](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0841-keys-and-rooms) |
