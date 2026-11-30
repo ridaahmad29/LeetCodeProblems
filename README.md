@@ -40,6 +40,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0150-evaluate-reverse-polish-notation](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
@@ -130,6 +131,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0063-unique-paths-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0200-number-of-islands) |
 | [0566-reshape-the-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0867-transpose-matrix) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -481,6 +483,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0547-number-of-provinces) |
 ## Divide and Conquer
 |  |
@@ -616,6 +619,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0144-binary-tree-preorder-traversal](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -766,6 +770,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0111-minimum-depth-of-binary-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0404-sum-of-left-leaves) |
