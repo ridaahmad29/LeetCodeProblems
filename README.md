@@ -481,6 +481,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0547-number-of-provinces) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -627,6 +628,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0538-convert-bst-to-greater-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0547-number-of-provinces) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0938-range-sum-of-bst) |
@@ -767,6 +769,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0322-coin-change](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0547-number-of-provinces](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Database
 |  |
@@ -877,4 +880,8 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0300-longest-increasing-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
