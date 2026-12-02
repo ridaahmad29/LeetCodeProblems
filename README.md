@@ -278,6 +278,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0387-first-unique-character-in-a-string](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0415-add-strings) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -321,6 +322,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0055-jump-game](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0409-longest-palindrome) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1386-cinema-seat-allocation](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/1386-cinema-seat-allocation) |
@@ -598,6 +600,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0225-implement-stack-using-queues](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
@@ -669,6 +672,7 @@ Practiced Arrays, Strings,Hashing, Linked Lists,Trees,Binary Search ,Recursion ,
 | [0042-trapping-rain-water](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/ridaahmad29/LeetCodeProblems/tree/master/0739-daily-temperatures) |
